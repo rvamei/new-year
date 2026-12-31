@@ -1,8 +1,8 @@
-// Tambah teman: "PIN": `surat`
 const surat = {
 "1708": `makasii ws mau ddi koncoku selama 3thn++ ikii aku gatauu te ngucapno yapa lagii tp intinee makasii bgt buat ws selalu ada nek aku butuh/ceritaa maaf nek aku dari dulu banyak ngerepotin ee. semoga km takde konflik lagii sm gol an e aul, trs di akhir sekolah iki semoga tmn" nde sekolah juga enak tanpa ada masalah apapun, langgeng teruss sm ukin, bahagia teruss yak. mungkin aku kdg kesel kek pas enek masalah sm aul cerito ng ak pas ws baikan kek aku dilupakan, tp engga ko poko ak liat dirimu bahagia aku seneng, 2027 be better, semoga hidup e lebih bahagiaa dri thn ikii dan semuaa impiane terwujud
 if u need me i'm here for uu`,
-"0904": `Thanks banget selama ini udah mau dengerin segala keluh kesah dan bebanku di tahun 2026 ini, intinya thanks for all ya. sorry juga kalau aku sering ganggu waktumu atau ada hal yang bikin kamu risih, dan mungkin kesalahanku di masa lalu sg menggores hati kecilmu itu, kan nggak ada yang tau ya hehe. tetep jadi orang baik terus yaa. semoga di tahun 2027 ini semua mimpimu pelan-pelan terwujud, makin dilancarin segala urusannya, dan sehat selalu. Happy New Year! ✨`
+"0904": `Thanks banget selama ini udah mau dengerin segala keluh kesah dan bebanku di tahun 2026 ini, intinya thanks for all ya. sorry juga kalau aku sering ganggu waktumu atau ada hal yang bikin kamu risih, dan mungkin kesalahanku di masa lalu sg menggores hati kecilmu itu, kan nggak ada yang tau ya hehe. tetep jadi orang baik terus yaa. semoga di tahun 2027 ini semua mimpimu pelan-pelan terwujud, makin dilancarin segala urusannya, dan sehat selalu. Happy New Year! ✨`,
+"2811": `"makasii ws mw mendengarkan keluh kesahku ttg sa beat you, fadly alw, new year waktunya diriku tanpa cowo" ituu, intinee makasii bgtt buat thn 2026 semoga thn ikii semua impianmu terwujud, ntah ketrima di ptn impian, atau fotbar pas foto angkatan dengan cowo paskib ituu,thanks for everything yak dan maap nek ak ada salah kata ataupun perbuatan asekk`
 };
 const notes = [
 ["bunga","Happiness","Semoga 2027 banyak hal kecil yang bikin km senyum."],
