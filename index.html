@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy New Year 2027</title>
+<meta name="claude:search" content="Kartu ucapan tahun baru 2027 bertema pink untuk HP. Ketuk amplop, ketik nama dan PIN, baca surat dengan efek ketik, lalu kocok botol berisi catatan kecil.">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital@0;1&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="s1">
+<h1>i have something<br><em>for you.</em></h1>
+<button id="amplop" aria-label="Buka amplop"><i></i><b><svg viewBox="0 0 24 24" width="28" height="28" fill="#c25f7d" style="vertical-align:middle"><path d="M12 21C-6 9 6-2 12 7c6-9 18 2 0 14z"/></svg></b></button>
+<p>tap amplopnya yaa</p>
+</section>
+<section id="s2" hidden>
+<h1>Happy New Year<br>2027</h1>
+<form id="fn"><p>Ketik nama kamu dulu</p><input id="nm" required maxlength="20" autocomplete="off"><button class="btn">Lanjut</button></form>
+</section>
+<section id="s3" hidden>
+<h1 id="halo"></h1>
+<form id="fp"><p>Sekarang masukin PIN kamu</p><input id="pin" inputmode="numeric" maxlength="4" autocomplete="off"><button class="btn">Buka surat</button><p id="err" role="alert"></p></form>
+</section>
+<section id="s4" hidden>
+<h2 id="untuk"></h2>
+<div class="kertas" id="surat"></div>
+<p><button class="btn" id="lanjut" hidden>Masih ada lagi</button></p>
+</section>
+<section id="s5" hidden>
+<h2>Little notes for u</h2>
+<p>kocok botolnya, terus tap satu kotak</p>
+<div id="botol"></div>
+<button class="btn" id="shake">Shake it!</button>
+</section>
+<div id="kartu" hidden><div><h2 id="judul"></h2><p id="isi"></p><button class="btn" id="tutup">Tutup</button></div></div>
+<button id="musik" aria-label="Musik" hidden></button>
+<script src="script.js"></script>
+</body>
+</html>

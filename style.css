@@ -1,0 +1,27 @@
+:root{--bg:#e8a9b8;--deep:#8c3f57;--cream:#fff7f1;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--deep);font:19px/1.6 "Patrick Hand",cursive;text-align:center;overflow-x:hidden}
+section{max-width:380px;margin:auto;padding:48px 20px;animation:muncul .9s}
+h1,h2{font-family:Lora,serif;font-weight:400;line-height:1.25;margin:0 0 12px}
+h1{font-size:2.4rem}
+input,.btn{font:inherit;border:2px solid var(--deep);border-radius:99px;padding:9px 22px;margin:6px;color:var(--deep);background:var(--cream)}
+input{width:11em;text-align:center}
+.btn{background:var(--deep);color:var(--cream)}
+.btn:active{transform:scale(.92)}
+#amplop{position:relative;width:260px;height:170px;margin:48px auto 20px;display:block;border:0;border-radius:12px;background:#cf7890;box-shadow:0 14px 30px #8c3f5755;animation:ayun 2.4s ease-in-out infinite}
+#amplop i{position:absolute;inset:0;background:#da8ca1;border-radius:12px;clip-path:polygon(0 0,50% 58%,100% 0)}
+#amplop b{position:absolute;left:104px;top:72px;width:52px;height:52px;border-radius:50%;background:var(--cream);font-size:26px;line-height:52px}
+.kertas{background:var(--cream);border-radius:18px;padding:20px;text-align:left;white-space:pre-wrap;min-height:200px}
+#botol{position:relative;width:240px;height:300px;margin:30px auto 16px;background:#fff5;border:3px solid var(--cream);border-radius:80px 80px 30px 30px}
+#botol:before{content:"";position:absolute;width:80px;height:26px;left:80px;top:-28px;background:var(--deep);border-radius:8px}
+#botol button{position:absolute;width:52px;height:52px;font-size:26px;border:0;border-radius:14px;background:var(--cream);box-shadow:0 4px 0 #c98798;left:0;top:0;padding:0}
+.kocok{animation:kocok .15s 5}
+#kartu{position:fixed;inset:0;background:#4a1f2db0;display:grid;place-items:center;padding:24px}
+#kartu div{background:var(--cream);border-radius:20px;padding:24px;max-width:300px;animation:muncul .5s cubic-bezier(.2,1.6,.4,1)}
+.jatuh{position:fixed;top:-40px;pointer-events:none;animation:jatuh linear forwards;z-index:5}
+#musik{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));font-size:20px;border:0;border-radius:50%;width:46px;height:46px;background:var(--cream)}
+[hidden]{display:none!important}
+@keyframes ayun{50%{transform:translateY(-10px) rotate(-3deg)}}
+@keyframes muncul{from{opacity:0;transform:translateY(30px) scale(.9)}}
+@keyframes jatuh{to{transform:translateY(110vh) rotate(360deg)}}
+@keyframes kocok{25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}}
