@@ -25,3 +25,17 @@ input{width:11em;text-align:center}
 @keyframes muncul{from{opacity:0;transform:translateY(30px) scale(.9)}}
 @keyframes jatuh{to{transform:translateY(110vh) rotate(360deg)}}
 @keyframes kocok{25%{transform:rotate(-9deg)}75%{transform:rotate(9deg)}}
+/* Efek glow */
+body{background:radial-gradient(circle at 50% 20%,#ffe3ea,#e8a9b8 55%,#d98ca2);background-attachment:fixed}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(#fff 1.5px,transparent 3px) 0 0/90px 110px,radial-gradient(#fff 1px,transparent 2px) 40px 60px/70px 80px;animation:kelip 2.5s ease-in-out infinite alternate}
+h1,h2{text-shadow:0 0 8px #fff,0 0 22px #fff9}
+#amplop{animation:ayun 2.4s ease-in-out infinite,pendar 1.6s ease-in-out infinite alternate}
+input:focus{outline:0;box-shadow:0 0 0 4px #fff8,0 0 22px #fff}
+.btn{box-shadow:0 0 14px #fff9,0 4px 14px #8c3f5766}
+.kertas{border:2px solid #fff;outline:2px dashed #e8a9b8;outline-offset:-10px;padding:26px;background:linear-gradient(160deg,#fffdfb,#ffeef1);animation:pendar 2s ease-in-out infinite alternate}
+#botol{box-shadow:0 0 30px #fffc,inset 0 0 30px #fff9}
+#botol button{box-shadow:0 0 12px #fff,0 4px 0 #c98798}
+#kartu div{box-shadow:0 0 40px 8px #ffc4d6}
+.jatuh{filter:drop-shadow(0 0 6px #fff)}
+@keyframes pendar{from{box-shadow:0 0 12px #fff8}to{box-shadow:0 0 36px 10px #fff}}
+@keyframes kelip{from{opacity:.2}to{opacity:.9}}
